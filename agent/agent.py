@@ -12,6 +12,8 @@ from tools import (
 from objects import Answer
 from uuid import uuid7
 from langchain.messages import HumanMessage
+from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+
 
 load_dotenv()
 
