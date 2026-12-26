@@ -12,3 +12,4 @@ llm = ChatOpenAI(
     max_tokens=500,
     reasoning_effort="low",
 )
+
