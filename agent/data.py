@@ -3,17 +3,17 @@ users_data = {
     "user123": {
         "book": {
             "price": 23,
-            "date": "2026-10-5"
+            "date": "2026-12-05"
         },
         "pen": {
             "price": 7,
-            "date": "2026-10-3"
+            "date": "2026-10-03"
         }
     },
     "user124": {
         "notebook": {
             "price": 12,
-            "date": "2026-10-6"
+            "date": "2026-10-06"
         }
     },
     "user125": {
@@ -23,21 +23,21 @@ users_data = {
         },
         "ruler": {
             "price": 5,
-            "date": "2026-9-24"
+            "date": "2026-09-24"
         }
     },
     "user126": {
         "backpack": {
             "price": 45,
-            "date": "2026-10-2"
+            "date": "2026-10-02"
         },
         "water_bottle": {
             "price": 18,
-            "date": "2026-7-25"
+            "date": "2026-07-25"
         },
         "lunch_box": {
             "price": 14,
-            "date": "2026-10-10"
+            "date": "2026-12-20"
         }
     },
     "user127": {
@@ -49,7 +49,7 @@ users_data = {
     "user128": {
         "stapler": {
             "price": 11,
-            "date": "2026-10-10"
+            "date": "2026-12-10"
         },
         "highlighter": {
             "price": 4,
@@ -59,15 +59,15 @@ users_data = {
     "user129": {
         "calculator": {
             "price": 29,
-            "date": "2026-9-24"
+            "date": "2026-09-24"
         },
         "folder": {
             "price": 6,
-            "date": "2026-10-25"
+            "date": "2026-11-25"
         },
         "usb_drive": {
             "price": 16,
-            "date": "2026-7-27"
+            "date": "2026-07-27"
         }
     },
     "user130": {
@@ -79,11 +79,11 @@ users_data = {
     "user131": {
         "desk_lamp": {
             "price": 28,
-            "date": "2026-10-4"
+            "date": "2026-10-04"
         },
         "mouse": {
             "price": 20,
-            "date": "2026-10-4"
+            "date": "2026-10-04"
         }
     },
     "user132": {
@@ -97,7 +97,7 @@ users_data = {
         },
         "canvas": {
             "price": 25,
-            "date": "2026-7-30"
+            "date": "2026-07-30"
         }
     }
 }

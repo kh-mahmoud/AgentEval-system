@@ -1,0 +1,1 @@
+eval_model = "gemini/gemini-3.5-flash"
